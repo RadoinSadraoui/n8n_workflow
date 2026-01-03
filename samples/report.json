@@ -1,0 +1,38 @@
+[
+  {
+    "city": "Paris",
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "temperature": 6.1,
+    "wind_speed": 14.2,
+    "precipitation": 0,
+    "aqi": 12,
+    "scores": { "temp": 80, "wind": 14, "precip": 0, "aqi": 12 },
+    "finalScore": 38,
+    "level": "JAUNE"
+  },
+  {
+    "city": "Berlin",
+    "lat": 52.52,
+    "lon": 13.405,
+    "temperature": 3.4,
+    "wind_speed": 22.1,
+    "precipitation": 0.5,
+    "aqi": 18,
+    "scores": { "temp": 86, "wind": 22, "precip": 5, "aqi": 18 },
+    "finalScore": 45,
+    "level": "JAUNE"
+  },
+  {
+    "city": "Madrid",
+    "lat": 40.4168,
+    "lon": -3.7038,
+    "temperature": 24.2,
+    "wind_speed": 8.6,
+    "precipitation": 0.0,
+    "aqi": 40,
+    "scores": { "temp": 29, "wind": 9, "precip": 0, "aqi": 40 },
+    "finalScore": 24,
+    "level": "VERT"
+  }
+]

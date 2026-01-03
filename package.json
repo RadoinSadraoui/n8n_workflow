@@ -1,0 +1,12 @@
+{
+  "name": "n8n-weather-alert",
+  "version": "1.0.0",
+  "description": "ETL script replicating n8n workflow for weather + AQI multi-city alerts",
+  "type": "module",
+  "scripts": {
+    "start": "node run.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

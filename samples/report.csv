@@ -1,0 +1,4 @@
+city,temperature,wind_speed,precipitation,aqi,finalScore,level
+"Paris","6.1","14.2","0","12","38","JAUNE"
+"Berlin","3.4","22.1","0.5","18","45","JAUNE"
+"Madrid","24.2","8.6","0","40","24","VERT"
